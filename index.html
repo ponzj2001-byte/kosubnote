@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0284c7">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="최고점국어">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>최고점국어</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/fonts.css?v=13af349d">
+<link rel="stylesheet" href="css/kb.css?v=13af349d">
+<link rel="stylesheet" href="css/app.css?v=13af349d">
+</head>
+<body data-theme="light">
+<header id="top">
+  <button class="tb" id="btnBack" aria-label="뒤로">‹</button>
+  <div id="topTitle">최고점국어</div>
+  <button class="tb" id="btnHelp" aria-label="사용 방법">?</button>
+  <button class="tb" id="btnSearch" aria-label="검색">⌕</button>
+  <button class="tb" id="btnSet" aria-label="설정">⚙</button>
+</header>
+<main id="view"></main>
+<nav id="tabs">
+  <button data-tab="home"><i>⌂</i><span>홈</span></button>
+  <button data-tab="sn"><i>❖</i><span>서브노트</span></button>
+  <button data-tab="st"><i>▤</i><span>기출통계</span></button>
+  <button data-tab="quiz"><i>✦</i><span>인출</span></button>
+  <button data-tab="my"><i>✎</i><span>내 공부</span></button>
+  <b id="tabInk"></b>
+</nav>
+<div id="sheet" hidden><div class="sheetBox"><div class="grab"></div><div id="sheetBody"></div></div></div>
+<div id="selBar" hidden></div>
+<div id="toast"></div>
+<div id="fx"></div>
+<script src="config.js?v=13af349d"></script>
+<script src="js/boot.js?v=13af349d"></script>
+</body>
+</html>
