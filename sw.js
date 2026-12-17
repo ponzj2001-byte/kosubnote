@@ -1,7 +1,7 @@
 // 오프라인 저장. 앱 파일은 네트워크 우선(새 버전 바로 반영, 연결이 느리면 3초 뒤 보관본), 암호화된 내용(c/)은 보관본 우선(한 번 받으면 다시 안 받음).
 // 사용자 입력(메모·일정 등)은 브라우저 저장소에 있으므로 여기서 건드리지 않는다. 내용을 바꾸면 DATA 이름을 올린다.
-const SHELL = 'kosn-shell-f8810ad7';
-const DATA = 'kosn-data-202612111352';
+const SHELL = 'kosn-shell-2490d6a3';
+const DATA = 'kosn-data-202612170112';
 const FILES = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'css/app.css', 'css/kb.css', 'css/fonts.css', 'fonts/Gaegu-400.woff2', 'fonts/Gaegu-700.woff2', 'fonts/HiMelody-400.woff2', 'fonts/MaruBuri-400.woff2', 'fonts/MaruBuri-700.woff2', 'fonts/NanumPenScript-400.woff2', 'fonts/OldHangul-400.woff2', 'icons/icon-192.png', 'icons/icon-512.png',
   'js/boot.js', 'js/core.js', 'js/reader.js', 'js/stats.js', 'js/quiz.js', 'js/study.js', 'js/guide.js', 'js/main.js'];
 
